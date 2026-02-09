@@ -1,0 +1,111 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.page {
+    height: 100vh;
+    background-color: #eee;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    grid-template-rows: 50px auto 50px;
+    grid-template-areas: "logo logo logo . nav nav nav nav nav nav"
+        ". cont cont cont cont cont . side side side"
+        "foot foot foot foot foot foot foot foot foot foot";
+}
+
+ul {
+    list-style: none;
+}
+
+ul li {
+    display: inline-block;
+    margin-left: 150px;
+    margin-top: 15px;
+}
+
+h2 {
+    grid-area: logo;
+    background-color: yellow;
+    color: black;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 110px;
+}
+
+nav {
+    grid-area: nav;
+    background-color: yellow;
+    color: black;
+}
+
+section {
+    grid-area: cont;
+    background-color: black;
+    color: yellow;
+    width: 800px;
+    height: 550px;
+    text-align: center;
+    padding: 10px;
+
+}
+
+img {
+    border: 5px solid yellow;
+    border-radius: 20%;
+    margin-top: 15px;
+    margin-left: 475px;
+
+}
+
+.img {
+    margin: 15px auto;
+    margin-left: 10px;
+    width: 70px;
+    height: 100px;
+    filter: blur(10px);
+    transition-duration: 0.7s;
+}
+
+.img:hover {
+    filter: blur(0);
+}
+
+.aa {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+}
+
+.aa:hover {
+    color: yellowgreen;
+}
+
+.aaa {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+    font-size: 35px;
+    text-decoration: none;
+    color: yellowgreen;
+}
+
+.aaa:hover {
+    color: yellow;
+}
+
+aside {
+    grid-area: side;
+    background-color: yellowgreen;
+    padding: 10px;
+}
+
+footer {
+    grid-area: foot;
+    background-color: yellow;
+    color: black;
+}
